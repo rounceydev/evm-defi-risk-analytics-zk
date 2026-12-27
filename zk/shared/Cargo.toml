@@ -1,0 +1,16 @@
+[package]
+name = "zk-shared"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Canonical witness encoding, commitments, and statement evaluation shared with the guest"
+
+[dependencies]
+risk-math = { path = "../../crates/risk-math", default-features = false }
+thiserror = { workspace = true }
+tiny-keccak = { workspace = true }
+
+[features]
+default = ["std"]
+std = ["risk-math/std"]
