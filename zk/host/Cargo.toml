@@ -1,0 +1,17 @@
+[package]
+name = "zk-host"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Native statement evaluation and optional SP1 proving host"
+
+[dependencies]
+risk-math = { workspace = true }
+serde = { workspace = true }
+thiserror = { workspace = true }
+zk-shared = { workspace = true }
+
+[features]
+default = []
+sp1 = []
